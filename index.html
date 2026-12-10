@@ -1,371 +1,698 @@
-<html lang='en'>
+
+<!DOCTYPE html>
+<html lang="en">
 <head>
 
-<meta charset='utf-8'>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
-<link rel="shortcut icon" type="image/png" href="img/Fav2.png"/>
-<link rel="shortcut icon" type="image/png" href="img/Fav2.png"/>
+<title>Robert Vandermolen | Mathematics</title>
 
-    
+<meta name="description" content="Robert Vandermolen, Associate Professor of Mathematics. Research in computational complexity, quantum information theory, and applied machine learning.">
 
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-166666236-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+<link rel="icon" type="image/png" href="img/Fav2.png">
 
-  gtag('config', 'UA-166666236-1');
-</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-
-	
-<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
-
-	
-<script type="text/x-mathjax-config">
-  MathJax.Hub.Config({tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']]}});
-</script>
-
-		
-<script type="text/javascript" async
-  src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-MML-AM_CHTML" async>
-</script>
-
-
-
-
-	
 <style>
 
+:root {
+    --blue: #0096ff;
+    --dark-blue: #006db8;
+    --dark: #222c35;
+    --gray: #626c75;
+    --light: #f5f8fa;
+    --border: #e0e5e9;
+}
+
+* {
+    box-sizing: border-box;
+}
+
 html {
-    overflow-y: hidden;
-    overflow-x: hidden;
+    scroll-behavior: smooth;
 }
 
-
-.column {
-  float: left;
-  width: 50%;
-}
-	
-.columnb {
-  float: left;
-  width: 50%;
+body {
+    margin: 0;
+    font-family: 'Raleway', sans-serif;
+    color: var(--dark);
+    background: white;
+    line-height: 1.8;
+    font-weight: 500;
 }
 
-/* Clear floats after the columns */
-.row:after {
-  content: "";
-  display: table;
-  clear: both;
+a {
+    color: var(--dark-blue);
+    text-decoration: none;
 }
+
+a:hover {
+    text-decoration: underline;
+}
+
+h1, h2, h3 {
+    line-height: 1.3;
+}
+
+h2 {
+    font-size: 1.65rem;
+    margin-top: 0;
+}
+
+h3 {
+    font-size: 1.15rem;
+}
+
+p {
+    margin: 0 0 18px;
+}
+
+/* NAVIGATION */
+
+header {
+    border-bottom: 1px solid var(--border);
+    background: white;
+}
+
+nav {
+    max-width: 1150px;
+    margin: auto;
+    padding: 20px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.brand {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--dark);
+}
+
+.accent {
+    color: var(--blue);
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.nav-links a {
+    color: var(--dark);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: var(--dark-blue);
+}
+
+/* MAIN CONTENT */
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 30px;
+}
+
+/* INTRODUCTION */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 55px;
+    align-items: center;
+    padding: 65px 0;
+}
+
+.hero h1 {
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    margin: 0 0 12px;
+}
+
+.position {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--dark-blue);
+    margin-bottom: 3px;
+}
+
+.institution {
+    font-size: 1rem;
+    color: var(--gray);
+    margin-bottom: 28px;
+}
+
+.portrait {
+    display: block;
+    width: 100%;
+    max-width: 365px;
+    height: auto;
+    margin: auto;
+    border-radius: 6px;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.button {
+    display: inline-block;
+    background: var(--dark-blue);
+    color: white;
+    padding: 10px 22px;
+    border: 1px solid var(--dark-blue);
+    border-radius: 4px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.button:hover {
+    background: #005b9a;
+    text-decoration: none;
+}
+
+.button-outline {
+    background: white;
+    color: var(--dark-blue);
+}
+
+.button-outline:hover {
+    background: var(--light);
+}
+
+/* SECTIONS */
+
+section {
+    padding: 40px 0;
+    border-top: 1px solid var(--border);
+}
+
+.section-title {
+    color: var(--dark-blue);
+    margin-bottom: 25px;
+}
+
+/* RESEARCH AND TEACHING CARDS */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.card {
+    padding: 25px;
+    background: var(--light);
+    border-left: 3px solid var(--blue);
+    border-radius: 4px;
+}
+
+.card h3 {
+    margin: 0 0 12px;
+}
+
+.card p {
+    font-size: 0.95rem;
+    margin-bottom: 0;
+}
+
+.small-label {
+    color: var(--dark-blue);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+}
+
+/* TEXTBOOK */
+
+.book {
+    background: var(--light);
+    padding: 30px;
+    border-radius: 5px;
+    border-left: 4px solid var(--blue);
+}
+
+.book h3 {
+    font-size: 1.5rem;
+    margin: 0 0 5px;
+}
+
+.book-subtitle {
+    color: var(--gray);
+    font-size: 1.1rem;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--light);
+    border-top: 1px solid var(--border);
+    text-align: center;
+    padding: 30px;
+    color: var(--gray);
+    font-size: 0.85rem;
+}
+
+footer a {
+    margin: 0 8px;
+}
+
+/* MOBILE LAYOUT */
+
+@media (max-width: 750px) {
+
+    nav {
+        justify-content: center;
+        text-align: center;
+        padding: 18px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .container {
+        padding: 0 22px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 35px 0;
+    }
+
+    .hero-image {
+        grid-row: 1;
+    }
+
+    .portrait {
+        max-width: 250px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .book {
+        padding: 22px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
 </style>
-	
-	
-<title>Robert Vandermolen PhD</title>
-	
-	
+
 </head>
-
-
-
-
-
 
 <body>
 
+<!-- NAVIGATION -->
+
+<header>
+    <nav aria-label="Main navigation">
+
+        <a class="brand" href="index.html">
+            <span class="accent">Rob</span>ert Vandermolen
+        </a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="research.html">Research</a>
+            <a href="#teaching">Teaching</a>
+            <a href="bk_etc.html">Resources</a>
+            <a href="cv.pdf">CV</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+    </nav>
+</header>
 
 
+<main class="container">
 
+<!-- ABOUT -->
 
+<div class="hero">
 
-	
-<div align='center' id='holder'></div>
+    <div>
 
+        <h1>
+            <span class="accent">Rob</span>ert Vandermolen
+        </h1>
 
+        <div class="position">
+            Associate Professor of Mathematics
+        </div>
 
-<div align='center' id='tool bar'></div>
+        <div class="institution">
+            <a href="https://www.smwc.edu">
+                Saint Mary-of-the-Woods College
+            </a>
+        </div>
 
+        <p>
+            I am a mathematician and educator with research interests
+            in algebraic approaches to computational complexity and
+            quantum information theory, as well as applications
+            of machine learning.
+        </p>
 
+        <p>
+            I received my Ph.D. in Mathematics from the University
+            of South Carolina in 2020 under the supervision of
+            Dr. Matthew Ballard, where my research focused on
+            algebraic geometry and derived categories.
+        </p>
 
-<div id='main' align='center'>
+        <p>
+            At SMWC, I teach a wide range of mathematics and
+            computational courses and coordinate our Mathematics,
+            Computer Science, and 3+1 Engineering programs.
+            One of my favorite parts of working at a small college
+            is having the opportunity to explore mathematics across
+            so many different disciplines with my students.
+        </p>
 
+        <div class="buttons">
 
-<div id='mainPic' align='center'><div style="padding-top:9px"><img src="img/me_serious.png" style="width:25%" id='mainmainPic'></div></div>
+            <a class="button" href="research.html">
+                My Research
+            </a>
 
+            <a class="button button-outline" href="cv.pdf">
+                Curriculum Vitae
+            </a>
 
+        </div>
 
-<div id='content' >
+    </div>
 
-<div id='contentHolder' style='overflow:auto'>
+    <div class="hero-image">
+        <img
+            src="img/me_serious.png"
+            class="portrait"
+            alt="Robert Vandermolen">
+    </div>
 
-<!-- PADDING -->
-<div align='center' id='padder' style="padding-right:50px; padding-left:5px; padding-top:9px; overflow:auto">
-
-
-
-
-<!-- ABOUT SECTION  -->
-<h3 class="mb-0">About</h3>
-<div align='justify'>
-<p>
-	I am an assistant professor of mathemtatics in the Department of Science and Mathematics 
-	at <a href='http://smwc.edu'>Saint Mary-of-the-Woods College</a> (SMWC). 
-</p>
-<p>
-	Having the opportunity to work at such a small school like SMWC with limited faculty I have
-	the opportunity to teach a wide variety of classes!
-</p>
-
-<p>
-	Some of the classes have included: Calculus 1, 2, and 3; Linear Algebra, Introduction to proofs; Elementary and 
-	Advanced Statistics; Abstract Algebra 1 and 2; Introduction to Analysis; Graph Theory; Introduction 
-	to Mathematical Computing; Discrete Mathematics; College Algebra; Pre-Calculus; Game Theory and Gambiling;
-	and Sports Ranking.
-</p>
-
-<p>Click for <a href="bk_etc.html"> Class Notes and Textbooks</a> for past and present classes</p>
 </div>
-
 
 
 <!-- RESEARCH -->
-<h3 class="mb-0">Research Interests</h3>
-<div align='justify'>
-<p>Click for a concise list of my <a href="research.html"> paper and preprints</a></p>
-<p>
-	My research interests varies extremeley. Since I was an undergraduate I have always
-	had an interest in quantum computing, a field where we consider computers that instead of working
-	off the quintessential "bits" of 1's and 0's instead plays with the wacky world
-	of quantum, where our "Q-bits" live in a perpetual space somewhere between these two values. These Qbits are
-	not 1's and they are not 0's but they are somehow between. I was lucky enought to collaborate with
-	a <a href="https://www.ams.org/notices/202402/rnoti-p272.pdf">friend</a>
-	on <a href="https://journals.aps.org/pra/abstract/10.1103/PhysRevA.105.032450">a paper</a> 
-	in this subject creating codes for correcting errors sending these Qbits down noisey channels/cables etc.
-</p>
-<p>
-	For my PhD Thesis I studied a branch of mathematics known as Algebraic Geometry under the supervision of
-	<a href='http://people.math.sc.edu/ballard/'>Dr. Matthew Ballard</a>. 
-	This branch of mathematics studies the properties of geometric objects which can be described 
-	by a polynomial equation. The geometric objects that I am most interested in are named after my 
-	academic great-grand father Shing-Tung Yau, known as a Calabi–Yau manifold. These objects have 
-	become most popular in theoretical physics, particularly in superstring theory, in which the extra 
-	dimensions of spacetime are conjectured to take the form of a 6-dimensional Calabi–Yau manifold, which led to 
-	the idea of mirror symmetry. My thesis was part of the a 
-	<a href="https://www.sciencedirect.com/science/article/abs/pii/S0021782421000143">paper</a> 
-	that I was excited to work on with many friends.
-</p>
-<p> 
-	I have always had an interest in algebra and logic which was only fueled by the numerous courses and seminars
-	I attended with <a href="https://genealogy.math.ndsu.nodak.edu/id.php?id=12996">Dr. George McNulty</a> 
-	in my time at UofSC. I have not found a place to make my mark on this field but I am always looking. Yet, it is 
-	George and <a href="https://charleston.edu/math/faculty-staff/faculty/calini-annalisa.php">Annalisa Calini</a>
-	who most greatly inspired writting the text book on 
-	<a href="https://github.com/Ferritin17/MA203">introduciton to proofs</a> (currently in-progress).
-</p>
-<p>
-	My time at CofC I was also influenced and mentored by 
-	<a href="https://charleston.edu/math/faculty-staff/faculty/smirnov-oleg.php">Dr. Oleg Smirnov</a> 
-	where we studied many amazing algebraic structures. I had the pleasure while I was working on my masters degree
-	to write a <a href="https://arxiv.org/abs/1709.08714">paper</a> at CofC 
-	about an extremely interesting algebraic structure known as Lie Triple Systems.
-	This paper was unfortunatley never published, but, excitedly, cited in mutliple published papers, i.e. still 
-	making an impact on the field.
-</p>
-<p>
-	Most recently I have been exploring applications to neural networks with interested faculty and students at SMWC.
-	We have been working on cellular identification of bacteria, and storm and air quality predictions. This has all 
-	been very interesting and exciting, nothing has come to light that is worth publication but we are still working
-	on many projects and I have even "gotten my hands dirty" in the microbiology lab growing and analyzing different
-	bacteria.
-</p>
-	
-</div>
+
+<section id="research">
+
+    <h2 class="section-title">Research</h2>
+
+    <p>
+        Much of my mathematical interest lies in understanding
+        computational problems through algebraic structures.
+        My current research explores problems in computational
+        complexity through the lens of algebraic geometry,
+        with a longer-term interest in connecting these ideas
+        with quantum information theory.
+    </p>
+
+    <p>
+        I also enjoy exploring applications of mathematics and
+        computation through interdisciplinary collaborations,
+        particularly in machine learning.
+    </p>
+
+    <div class="card-grid">
+
+        <article class="card">
+
+            <div class="small-label">Current Research</div>
+
+            <h3>Computational Complexity</h3>
+
+            <p>
+                Investigating algebraic refutations of the graph
+                3-coloring problem through embeddings into
+                algebraic varieties over finite fields.
+                Computational experiments help guide conjectures
+                and theoretical investigations.
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <div class="small-label">Research Interest</div>
+
+            <h3>Quantum Information Theory</h3>
+
+            <p>
+                Exploring algebraic and graph-theoretic approaches
+                to quantum information, building on my previous
+                research in
+                <a href="https://doi.org/10.1103/PhysRevA.105.032450">
+                    quantum error correction
+                </a>.
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <div class="small-label">Current Collaboration</div>
+
+            <h3>Machine Learning in Microscopy</h3>
+
+            <p>
+                Collaborative research with Dr. John Davis
+                investigating the application of neural networks
+                to bacterial identification using microscopy images.
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <div class="small-label">Mathematical Background</div>
+
+            <h3>Algebraic Geometry</h3>
+
+            <p>
+                My doctoral research focused on derived categories
+                and their applications in algebraic geometry,
+                including work on
+                <a href="https://www.sciencedirect.com/science/article/abs/pii/S0021782421000143">
+                    kernels for Grassmann flops
+                </a>.
+            </p>
+
+        </article>
+
+    </div>
+
+    <p style="margin-top: 25px;">
+        <a href="research.html">
+            Publications, preprints, and research &rarr;
+        </a>
+    </p>
+
+</section>
 
 
+<!-- TEACHING -->
+
+<section id="teaching">
+
+    <h2 class="section-title">Teaching</h2>
+
+    <p>
+        Teaching at a small liberal arts college has given me
+        the opportunity to teach mathematics at nearly every
+        undergraduate level, from introductory courses to
+        advanced proof-based mathematics, as well as graduate
+        courses in statistics and analytics.
+    </p>
+
+    <p>
+        I am particularly interested in how we teach students
+        to think mathematically, rather than simply perform
+        mathematical procedures. I use open educational resources
+        and freely accessible materials throughout my courses
+        and have developed a modified mastery-based learning
+        system for Calculus and College Physics.
+    </p>
+
+    <div class="card-grid">
+
+        <article class="card">
+
+            <h3>Pure Mathematics</h3>
+
+            <p>
+                Abstract Algebra, Real Analysis, Introduction to
+                Proofs, Linear Algebra, Discrete Mathematics,
+                and Graph Theory.
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <h3>Applied and Computational Mathematics</h3>
+
+            <p>
+                Mathematical Computing, Linear Optimization,
+                Statistics, Machine Learning, Sports Analytics,
+                and Quantum Algorithms.
+            </p>
+
+        </article>
+
+    </div>
+
+    <p style="margin-top: 25px;">
+        <a href="bk_etc.html">
+            Class notes and instructional resources &rarr;
+        </a>
+    </p>
+
+</section>
 
 
+<!-- TEXTBOOK -->
 
-            
+<section id="textbook">
+
+    <h2 class="section-title">Open Educational Resources</h2>
+
+    <div class="book">
+
+        <div class="small-label">
+            Open-Access Mathematics Textbook
+        </div>
+
+        <h3>A Beginning, a Muddle, and an End</h3>
+
+        <p class="book-subtitle">
+            Proof Anyone Can Prove
+        </p>
+
+        <p>
+            An introduction to mathematical proofs intended
+            to bridge the gap between computational mathematics
+            courses, such as Calculus, and proof-based courses,
+            such as Abstract Algebra and Real Analysis.
+        </p>
+
+        <p>
+            The textbook is freely available, includes original
+            illustrations, and continues to evolve through
+            its use in my Introduction to Proofs course.
+        </p>
+
+        <a class="button" href="book/web/frontmatter.html">
+            Read the Textbook
+        </a>
+
+    </div>
+
+</section>
 
 
+<!-- STUDENT RESEARCH -->
+
+<section id="student-research">
+
+    <h2 class="section-title">Working with Students</h2>
+
+    <p>
+        One of the most rewarding aspects of teaching mathematics
+        is working with students on problems that extend beyond
+        the traditional classroom.
+    </p>
+
+    <p>
+        My undergraduate research collaborations have included
+        computational complexity, basketball lineup optimization,
+        neural networks for bacterial identification, temperature
+        effects on plant growth, tornado prediction, and
+        air quality modeling.
+    </p>
+
+    <p>
+        I have also supervised independent studies in Lie Algebras,
+        Topology, Algebraic Geometry, Machine Learning, and
+        the mathematics of game shows and gambling.
+    </p>
+
+</section>
 
 
 <!-- CONTACT -->
-<h3 class="mb-0">Contact</h3>
-<p>Email: Robert.Vandermolen(at)smwc(dot)edu</p>
-<p>Office: Hulman Hall #306</p>
-          
-<!--
-<p>
-<a href="noether.html" class="mr-2 mb-2">Collected works of mine from #Noethember celebrating the life and career of Emmy Noether.</a>
-</p>
--->
+
+<section id="contact">
+
+    <h2 class="section-title">Contact</h2>
+
+    <p>
+        Robert Vandermolen<br>
+        Associate Professor of Mathematics<br>
+        Saint Mary-of-the-Woods College
+    </p>
+
+    <p>
+        Email:
+        <a href="mailto:robert.vandermolen@smwc.edu">
+            Robert.Vandermolen@smwc.edu
+        </a>
+        <br>
+        Office: Hulman Hall 306
+    </p>
+
+</section>
+
+</main>
 
 
-</div>
+<!-- FOOTER -->
 
+<footer>
 
+    <p>
+        Robert Vandermolen | Mathematics
+    </p>
 
+    <a href="https://github.com/robertvandermolen">
+        GitHub
+    </a>
 
-</div>
+    <a href="research.html">
+        Publications
+    </a>
 
+    <a href="book/web/frontmatter.html">
+        Textbook
+    </a>
 
-</div>
+</footer>
 
-</div>
-
-
-
-	
-	
-	
-	
-<script type='text/javascript' src='scripts/windowSize.js'></script>
-
-<script type='text/javascript' src='scripts/menu.js'></script>
-
-
-
-	
-<script>
-
-
-	
-	
-	
-	where='abt';
-	
-	
-	var main=document.getElementById('main');
-	var pic=document.getElementById('mainPic');
-	var thePic=document.getElementById('mainmainPic');
-	var cont=document.getElementById('content');
-	var contHold=document.getElementById('contentHolder');
-	var padder=document.getElementById('padder');
-	
-	
-	
-	var mainStyle=document.createAttribute('style');
-	var mainClass=document.createAttribute('class');
-	
-	
-	var picClass=document.createAttribute('class');
-	
-	var theStyle=document.createAttribute('style');
-	
-	var contClass=document.createAttribute('class');
-	var contStyle=document.createAttribute('style');
-	
-	var padStyle=document.createAttribute('style');
-
-	
-		
-	
-	DrawBanner();
-	
-	DrawWindow();
-	
-	
-		
-	//RESIZE
-	window.addEventListener("resize", resizer);
-	
-	
-	
-	
-	
-	function DrawWindow(){
-	
-		var theMainSize='';
-		
-		var offset=main.offsetTop;
-		var p=h-offset;
-	
-		//FULL SCREEN ON DESKTOP
-		if (w>=1032 && phoneNo()){
-			
-			mainClass.value='row';
-			contClass.value='column';
-			picClass.value='columnb';
-			if(0.5*w<=0.98*p){
-				theStyle.value='width:'+0.5*w+'px; padding-left:25px; padding-top:'+eval((p-(0.5*w))/2)+'px; ';
-			}
-			if(0.5*w>0.98*p){
-				theStyle.value='height:'+0.98*p+'px; padding-left:25px;';
-			}
-			contStyle.value='height:'+p+'px; overflow-y:auto;';
-			
-			padStyle.value="padding-right:50px; padding-left:5px; padding-top:9px"
-			
-			
-			main.setAttributeNode(mainClass);
-			
-			contHold.setAttributeNode(contStyle);
-			cont.setAttributeNode(contClass);
-			
-			
-			pic.setAttributeNode(picClass);
-			thePic.setAttributeNode(theStyle);
-			
-			padder.setAttributeNode(padStyle);
-			
-			
-			
-			theMainSize='big';
-			
-			
-			
-		}
-		
-		//NOT FULL SCREEN
-		if (w<1032){
-			console.log('not full screen');
-			console.log('w: '+w);
-			mainStyle.value='height:'+p+'px; overflow-y:auto;';
-			
-			mainClass.value='';
-			contClass.value='';
-			picClass.value='';
-			theStyle.value='width:100%';
-			contStyle.value='';
-			
-			padStyle.value="padding-right:50px; padding-left:50px; padding-top:9px"
-			
-			
-			main.setAttributeNode(mainClass);
-			main.setAttributeNode(mainStyle);
-			
-			contHold.setAttributeNode(contStyle);
-			cont.setAttributeNode(contClass);
-			
-			
-			pic.setAttributeNode(picClass);
-			thePic.setAttributeNode(theStyle);
-			
-			padder.setAttributeNode(padStyle);
-			
-			
-			theMainSize='med';
-			
-			
-		}
-		
-		
-	
-	
-	}
-	
-	
-	
-		
-		
-		
-	
-	
-</script>
- 
 </body>
-
 </html>
