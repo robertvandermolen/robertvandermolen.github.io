@@ -1,14 +1,15 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Robert Vandermolen | Mathematics</title>
+<title>Research | Robert Vandermolen</title>
 
-<meta name="description" content="Robert Vandermolen, Associate Professor of Mathematics at Saint Mary-of-the-Woods College. Mathematics, undergraduate research, teaching, and open educational resources.">
+<meta name="description" content="Mathematical research, publications, and ongoing projects by Robert Vandermolen.">
 
 <link rel="icon" type="image/png" href="img/Fav2.png">
 
@@ -16,370 +17,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-<style>
-
-:root {
-    --blue: #0096ff;
-    --dark-blue: #006db8;
-    --dark: #222c35;
-    --gray: #626c75;
-    --light: #f5f8fa;
-    --border: #e0e5e9;
-}
-
-* {
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    margin: 0;
-    font-family: 'Raleway', sans-serif;
-    color: var(--dark);
-    background: white;
-    line-height: 1.8;
-    font-weight: 500;
-}
-
-a {
-    color: var(--dark-blue);
-    text-decoration: none;
-}
-
-a:hover {
-    text-decoration: underline;
-}
-
-a:focus-visible {
-    outline: 2px solid var(--dark-blue);
-    outline-offset: 4px;
-}
-
-h1, h2, h3 {
-    line-height: 1.3;
-}
-
-h2 {
-    font-size: 1.65rem;
-    margin-top: 0;
-}
-
-h3 {
-    font-size: 1.15rem;
-}
-
-p {
-    margin: 0 0 18px;
-}
-
-/* NAVIGATION */
-
-header {
-    border-bottom: 1px solid var(--border);
-    background: white;
-}
-
-nav {
-    max-width: 1150px;
-    margin: auto;
-    padding: 20px 30px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-.brand {
-    font-size: 1.2rem;
-    font-weight: 700;
-    color: var(--dark);
-}
-
-.accent {
-    color: var(--blue);
-}
-
-.nav-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 22px;
-}
-
-.nav-links a {
-    color: var(--dark);
-    font-size: 0.9rem;
-    font-weight: 600;
-}
-
-.nav-links a:hover {
-    color: var(--dark-blue);
-}
-
-/* MAIN CONTENT */
-
-.container {
-    max-width: 1100px;
-    margin: auto;
-    padding: 0 30px;
-}
-
-/* ABOUT ME */
-
-.hero {
-    display: grid;
-    grid-template-columns: 1.5fr 1fr;
-    gap: 55px;
-    align-items: center;
-    padding: 60px 0;
-}
-
-.hero h1 {
-    font-size: clamp(2.2rem, 5vw, 3.5rem);
-    font-weight: 700;
-    letter-spacing: -1.5px;
-    margin: 0 0 12px;
-}
-
-.position {
-    font-size: 1.25rem;
-    font-weight: 600;
-    color: var(--dark-blue);
-    margin-bottom: 3px;
-}
-
-.institution {
-    color: var(--gray);
-    margin-bottom: 28px;
-}
-
-.portrait {
-    display: block;
-    width: 100%;
-    max-width: 365px;
-    height: auto;
-    margin: auto;
-    border-radius: 6px;
-}
-
-/* BUTTONS */
-
-.buttons {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-top: 25px;
-}
-
-.button {
-    display: inline-block;
-    background: var(--dark-blue);
-    color: white;
-    padding: 10px 22px;
-    border: 1px solid var(--dark-blue);
-    border-radius: 4px;
-    font-size: 0.9rem;
-    font-weight: 600;
-}
-
-.button:hover {
-    background: #005b9a;
-    text-decoration: none;
-}
-
-.button-outline {
-    background: white;
-    color: var(--dark-blue);
-}
-
-.button-outline:hover {
-    background: var(--light);
-}
-
-/* SECTIONS */
-
-section {
-    padding: 40px 0;
-    border-top: 1px solid var(--border);
-}
-
-.section-title {
-    color: var(--dark-blue);
-    margin-bottom: 25px;
-}
-
-/* FEATURED TEXTBOOK */
-
-.book-feature {
-    display: grid;
-    grid-template-columns: 1fr 2fr;
-    align-items: center;
-    gap: 40px;
-    background: var(--light);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 35px;
-}
-
-.book-display {
-    background: #163b56;
-    color: white;
-    aspect-ratio: 3 / 4;
-    padding: 28px;
-    border-radius: 3px 8px 8px 3px;
-    border-left: 8px solid #0096ff;
-    box-shadow: 5px 6px 12px #00000020;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    max-width: 240px;
-    width: 100%;
-    margin: auto;
-}
-
-.book-display .book-title {
-    font-size: 1.7rem;
-    font-weight: 700;
-    line-height: 1.25;
-}
-
-.book-display .book-subtitle {
-    color: #b8def9;
-    font-size: 1rem;
-    margin-top: 12px;
-}
-
-.book-display .book-author {
-    font-size: 0.85rem;
-}
-
-.book-description h2 {
-    margin: 8px 0 5px;
-    font-size: 1.8rem;
-}
-
-.book-description h3 {
-    color: var(--gray);
-    font-weight: 500;
-    margin-top: 5px;
-}
-
-.small-label {
-    color: var(--dark-blue);
-    font-size: 0.75rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 1.5px;
-    margin-bottom: 8px;
-}
-
-/* PROJECT AND SUBJECT CARDS */
-
-.card-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 22px;
-    margin: 25px 0;
-}
-
-.card {
-    padding: 23px;
-    background: var(--light);
-    border-left: 3px solid var(--blue);
-    border-radius: 4px;
-}
-
-.card h3 {
-    margin: 0 0 12px;
-}
-
-.card p {
-    font-size: 0.95rem;
-    margin-bottom: 0;
-}
-
-.recognition {
-    color: var(--gray);
-    font-size: 0.9rem;
-    margin-top: 25px;
-    padding-left: 15px;
-    border-left: 2px solid var(--blue);
-}
-
-/* FOOTER */
-
-footer {
-    background: var(--light);
-    border-top: 1px solid var(--border);
-    text-align: center;
-    padding: 30px;
-    color: var(--gray);
-    font-size: 0.85rem;
-}
-
-footer a {
-    margin: 0 8px;
-}
-
-/* MOBILE LAYOUT */
-
-@media (max-width: 750px) {
-
-    nav {
-        justify-content: center;
-        text-align: center;
-        padding: 18px;
-    }
-
-    .nav-links {
-        justify-content: center;
-        gap: 15px;
-    }
-
-    .container {
-        padding: 0 22px;
-    }
-
-    .hero {
-        grid-template-columns: 1fr;
-        gap: 30px;
-        padding: 35px 0;
-    }
-
-    .hero-image {
-        grid-row: 1;
-    }
-
-    .portrait {
-        max-width: 250px;
-    }
-
-    .card-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .book-feature {
-        grid-template-columns: 1fr;
-        padding: 24px;
-        gap: 28px;
-    }
-
-    .book-display {
-        max-width: 200px;
-    }
-
-}
-
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
-}
-
-</style>
+<link rel="stylesheet" href="style.css">
 
 </head>
 
@@ -397,12 +35,12 @@ footer a {
         <div class="nav-links">
             <a href="index.html">Home</a>
             <a href="muddle.html">Textbook</a>
-            <a href="#student-research">Student Research</a>
-            <a href="research.html">Research</a>
-            <a href="#teaching">Teaching</a>
+            <a href="student_research.html">Student Research</a>
+            <a href="research.html" aria-current="page">Research</a>
+            <a href="teach.html">Teaching</a>
             <a href="bk_etc.html">Resources</a>
             <a href="new_CV.pdf">CV</a>
-            <a href="#contact">Contact</a>
+            <a href="index.html#contact">Contact</a>
         </div>
 
     </nav>
@@ -412,555 +50,480 @@ footer a {
 <main class="container">
 
 
-<!-- 1. ABOUT ME -->
+<!-- RESEARCH INTERESTS -->
 
-<div class="hero">
+<div class="page-heading">
 
-    <div>
+    <h1>Research</h1>
 
-        <h1>
-            <span class="accent">Rob</span>ert Vandermolen
-        </h1>
+    <p>
+        While my mathematical background is in algebraic
+        geometry, I have always been interested in questions
+        involving computation. In particular, I am interested
+        in what algebraic geometry can tell us about
+        computational complexity and quantum information theory.
+    </p>
 
-        <div class="position">
-            Associate Professor of Mathematics
-        </div>
+    <p>
+        I also enjoy the more applied side of computational
+        mathematics, particularly designing and implementing
+        neural networks to solve problems in other disciplines.
+    </p>
 
-        <div class="institution">
-            <a href="https://www.smwc.edu">
-                Saint Mary-of-the-Woods College
-            </a>
-        </div>
+    <div class="buttons">
 
-        <p>
-            I am an Associate Professor of Mathematics at
-            Saint Mary-of-the-Woods College (SMWC), where I
-            also coordinate our Mathematics, Computer Science,
-            and 3+1 Engineering programs.
-        </p>
+        <a class="button button-outline" href="#current">
+            Current Research
+        </a>
 
-        <p>
-            One of my favorite things about teaching at a small
-            college is the opportunity to explore such a wide
-            variety of mathematics with my students. I enjoy
-            everything from abstract algebra and geometry to
-            computational mathematics and the many places where
-            mathematics intersects with other disciplines.
-        </p>
+        <a class="button button-outline" href="#publications">
+            Publications
+        </a>
 
-        <p>
-            I received my Ph.D. in Mathematics from the
-            University of South Carolina in 2020 under the
-            supervision of Dr. Matthew Ballard, and my bachelor's
-            and master's degrees in Mathematics from the
-            College of Charleston.
-        </p>
+        <a class="button button-outline" href="#background">
+            Mathematical Background
+        </a>
 
-        <div class="buttons">
-
-            <a class="button" href="new_CV.pdf">
-                Curriculum Vitae
-            </a>
-
-            <a class="button button-outline" href="bk_etc.html">
-                Class Notes &amp; Textbooks
-            </a>
-
-        </div>
-
-    </div>
-
-    <div class="hero-image">
-        <img
-            src="img/me_serious.png"
-            class="portrait"
-            alt="Robert Vandermolen">
     </div>
 
 </div>
 
 
-<!-- 2. FEATURED TEXTBOOK -->
+<!-- CURRENT RESEARCH -->
 
-<section id="textbook">
+<section id="current">
 
-    <div class="book-feature">
+    <h2 class="section-title">Current Research</h2>
 
-        <div class="book-display">
+    <article class="publication">
 
-            <div>
-                <div class="book-title">
-                    A Beginning,<br>
-                    a Muddle,<br>
-                    and an End
-                </div>
+        <div class="small-label">Ongoing Mathematical Research</div>
 
-                <div class="book-subtitle">
-                    Proof Anyone Can Prove
-                </div>
-            </div>
+        <h3>Algebraic Approaches to Computational Complexity</h3>
 
-            <div class="book-author">
-                Robert Vandermolen
-            </div>
+        <p>
+            One of the questions I am currently interested in
+            is whether different algebraic descriptions of
+            the same computational problem can lead to more
+            efficient algorithms for refuting its solutions.
+        </p>
+
+        <p>
+            In particular, I am investigating the graph
+            3-coloring problem and the efficiency of
+            refutation algorithms arising from different
+            embeddings of the problem into algebraic
+            varieties over finite fields.
+        </p>
+
+        <p>
+            This project began as a summer undergraduate
+            research collaboration in 2026. Although the
+            research is primarily theoretical, computational
+            experiments have been useful in exploring examples
+            and developing conjectures.
+        </p>
+
+        <p>
+            Eventually, I hope to explore how some of these
+            ideas might connect with problems in quantum
+            computational complexity.
+        </p>
+
+    </article>
+
+
+    <article class="publication">
+
+        <div class="small-label">
+            Ongoing Interdisciplinary Collaboration
+        </div>
+
+        <h3>Machine Learning Applications in Microscopy</h3>
+
+        <p>
+            I am currently collaborating with Dr. John Davis
+            on applications of machine learning to bacterial
+            identification using microscopy images.
+        </p>
+
+        <p>
+            Much of my involvement has been in the design,
+            implementation, and training of neural networks
+            using Python and TensorFlow.
+        </p>
+
+        <p>
+            One of the things I have particularly enjoyed
+            about this collaboration is getting outside of
+            mathematics and into the microbiology laboratory.
+            It is always interesting to see the problems
+            mathematicians and computer scientists approach
+            from very different perspectives than scientists
+            working directly with the data.
+        </p>
+
+    </article>
+
+</section>
+
+
+<!-- PEER-REVIEWED PUBLICATIONS -->
+
+<section id="publications">
+
+    <h2 class="section-title">Publications</h2>
+
+
+    <!-- QUANTUM ERROR CORRECTION -->
+
+    <article class="publication">
+
+        <h3>Graph-theoretic approach to quantum error correction</h3>
+
+        <p class="publication-authors">
+            Robert Vandermolen and Duncan Wright
+        </p>
+
+        <p class="publication-journal">
+            <em>Physical Review A</em>,
+            105(3), 032450 (2022).
+        </p>
+
+        <div class="publication-links">
+
+            <a href="https://doi.org/10.1103/PhysRevA.105.032450">
+                Publication
+            </a>
+
+            <a href="https://arxiv.org/abs/2110.08414">
+                arXiv
+            </a>
+
+            <a href="https://arxiv.org/pdf/2110.08414">
+                PDF
+            </a>
 
         </div>
 
-        <div class="book-description">
+        <details>
 
-            <div class="small-label">
-                My Open-Access Mathematics Textbook
-            </div>
-
-            <h2>A Beginning, a Muddle, and an End</h2>
-
-            <h3>Proof Anyone Can Prove</h3>
+            <summary>Abstract</summary>
 
             <p>
-                One of the most difficult transitions for a
-                mathematics student is moving from classes
-                like Calculus to classes like Abstract Algebra
-                and Real Analysis. Suddenly, the way we do
-                mathematics changes.
+                We investigate a class of quantum error-correcting
+                codes to correct errors on both qubits and
+                higher-state quantum systems represented as qudits.
+                These codes arise from an original graph-theoretic
+                representation of sets of quantum errors. In this
+                framework, we represent the algebraic conditions
+                for error correction in terms of edge avoidance
+                between graphs providing a visual representation
+                of the interplay between errors and error-correcting
+                codes. Most importantly, this framework supports
+                the development of quantum codes that correct
+                against a predetermined set of errors, in contrast
+                to current methods. A heuristic algorithm is
+                presented, providing steps to develop codes that
+                correct against an arbitrary noisy channel. We
+                benchmark the correction capability of reflexive
+                stabilizer codes for the case of single-qubit
+                errors by comparison to existing stabilizer codes
+                that are widely used. In addition, we present two
+                instances of optimal encodings: an optimal encoding
+                for fully correlated noise, which achieves a higher
+                encoding rate than previously known, and a minimal
+                encoding for single-qudit errors on a four-state
+                system.
             </p>
 
-            <p>
-                I wrote and illustrated this textbook to help
-                students navigate that transition while holding
-                on to the things that made them enjoy
-                mathematics in the first place.
-            </p>
+        </details>
 
-            <p>
-                The book is freely available online, and I
-                continue to refine and expand it through its
-                use in my Introduction to Proofs course.
-            </p>
+    </article>
 
-            <div class="buttons">
 
-                <a class="button"
-                   href="book/web/index.html">
-                    Read the Textbook
-                </a>
+    <!-- GRASSMANN FLOPS -->
 
-                <a class="button button-outline"
-                   href="muddle.html">
-                    About the Book
-                </a>
+    <article class="publication">
 
-            </div>
+        <h3>Kernels for Grassmann flops</h3>
+
+        <p class="publication-authors">
+            Matthew R. Ballard, Nitin K. Chidambaram,
+            David Favero, Patrick K. McFaddin,
+            and Robert R. Vandermolen
+        </p>
+
+        <p class="publication-journal">
+            <em>Journal de Mathématiques Pures et Appliquées</em>,
+            147, 29–59 (2021).
+        </p>
+
+        <div class="publication-links">
+
+            <a href="https://doi.org/10.1016/j.matpur.2021.01.005">
+                Publication
+            </a>
+
+            <a href="https://arxiv.org/abs/1904.12195">
+                arXiv
+            </a>
+
+            <a href="https://arxiv.org/pdf/1904.12195">
+                PDF
+            </a>
 
         </div>
 
-    </div>
+        <details>
+
+            <summary>Abstract</summary>
+
+            <p>
+                We develop a generalization of the
+                <em>Q</em>-construction of the first author,
+                Diemer, and the third author for Grassmann
+                flops over an arbitrary field of characteristic
+                zero. This generalization provides a canonical
+                idempotent kernel on the derived category of
+                the associated global quotient stack. This
+                idempotent kernel, after restriction, induces
+                a derived equivalence over any twisted form of
+                a Grassmann flop. Furthermore its image, after
+                restriction to the geometric invariant theory
+                semistable locus, opens a canonical window in
+                the derived category of the quotient stack.
+                We check this window coincides with the set of
+                representations used by Kapranov to form a full
+                exceptional collection on Grassmannians. Even
+                in the well-studied special case of standard
+                Atiyah flops, the arguments yield a new proof
+                of the derived equivalence.
+            </p>
+
+        </details>
+
+    </article>
 
 </section>
 
 
-<!-- 3. WORKING WITH STUDENTS -->
+<!-- PREPRINTS -->
 
-<section id="student-research">
+<section id="preprints">
 
-    <h2 class="section-title">Working with Students</h2>
+    <h2 class="section-title">Preprints</h2>
 
-    <p>
-        Some of my favorite mathematics happens outside the
-        classroom. I particularly enjoy working with students
-        on questions whose answers neither of us necessarily
-        knows. These projects have taken me into some
-        interesting areas of mathematics and some equally
-        interesting areas outside of mathematics!
-    </p>
+    <article class="publication">
 
-    <div class="card-grid">
+        <h3>Universal imbedding of a Hom-Lie Triple System</h3>
 
-        <article class="card">
+        <p class="publication-authors">
+            Robert Vandermolen
+        </p>
 
-            <div class="small-label">
-                Mathematics &amp; Computer Science
-            </div>
+        <p class="publication-journal">
+            arXiv:1709.08714 (2017).
+        </p>
 
-            <h3>Computational Complexity</h3>
+        <div class="publication-links">
 
-            <p>
-                Investigating the efficiency of algebraic
-                refutation algorithms for the graph 3-coloring
-                problem through different embeddings into
-                algebraic varieties over finite fields.
-                This ongoing project began as a summer
-                undergraduate research experience in 2026.
-            </p>
+            <a href="https://arxiv.org/abs/1709.08714">
+                arXiv
+            </a>
 
-        </article>
+            <a href="https://arxiv.org/pdf/1709.08714">
+                PDF
+            </a>
 
-        <article class="card">
+        </div>
 
-            <div class="small-label">
-                Mathematics &amp; Sports
-            </div>
+        <details>
 
-            <h3>Basketball Lineup Optimization</h3>
+            <summary>Abstract</summary>
 
             <p>
-                Developing linear optimization models for
-                selecting basketball lineups using data from
-                the SMWC women's basketball team. Presented
-                at the Indiana Academy of Science in 2025.
+                In this article we will build a universal
+                imbedding of a regular Hom-Lie triple system
+                into a Lie algebra and show that the category
+                of regular Hom-Lie triple systems is equivalent
+                to a full subcategory of pairs of
+                &#8484;/2&#8484;-graded Lie algebras and Lie
+                algebra automorphism, then finally give some
+                characterizations of this subcategory.
             </p>
 
-        </article>
+        </details>
 
-        <article class="card">
-
-            <div class="small-label">
-                Mathematics &amp; Biology
-            </div>
-
-            <h3>Machine Learning in Microscopy</h3>
-
-            <p>
-                Working with faculty and students to develop
-                neural networks for bacterial identification
-                using microscopy images. Presented at the
-                Indiana Academy of Science in 2024.
-            </p>
-
-        </article>
-
-        <article class="card">
-
-            <div class="small-label">
-                Mathematics &amp; Environment
-            </div>
-
-            <h3>Environmental Modeling</h3>
-
-            <p>
-                Student research projects investigating
-                tornado prediction, air quality, and the
-                relationship between temperature and plant
-                growth through mathematical and computational
-                modeling.
-            </p>
-
-        </article>
-
-    </div>
-
-    <h3>Independent Studies</h3>
-
-    <p>
-        I have also had the pleasure of supervising independent
-        studies in Lie Algebras, Topology, Introduction to
-        Algebraic Geometry, Machine Learning, and the
-        mathematics of Game Shows and Gambling.
-    </p>
+    </article>
 
 </section>
 
 
-<!-- 4. RESEARCH -->
+<!-- DISSERTATIONS AND THESES -->
 
-<section id="research">
+<section id="theses">
 
-    <h2 class="section-title">Research</h2>
+    <h2 class="section-title">Dissertation and Thesis</h2>
 
-    <p>
-        My mathematical background is in algebraic geometry,
-        with my doctoral research focusing on derived
-        categories. More recently, my interests have shifted
-        toward algebraic approaches to problems in
-        computational complexity and quantum information
-        theory.
-    </p>
+    <article class="publication">
 
-    <div class="card-grid">
+        <div class="small-label">Doctoral Dissertation</div>
 
-        <article class="card">
+        <h3>Windows and Generalized Drinfeld Kernels</h3>
 
-            <div class="small-label">Current Research</div>
+        <p class="publication-journal">
+            University of South Carolina, 2020.
+        </p>
 
-            <h3>Computational Complexity</h3>
+        <p>
+            Advisor: Dr. Matthew Ballard
+        </p>
 
-            <p>
-                My current theoretical research investigates
-                algebraic refutations of graph coloring
-                problems over finite fields. I also use
-                computational experiments to explore examples
-                and guide conjectures.
-            </p>
+        <div class="publication-links">
 
-        </article>
+            <a href="https://scholarcommons.sc.edu/etd/5855/">
+                Read Dissertation
+            </a>
 
-        <article class="card">
+        </div>
 
-            <div class="small-label">Research Interests</div>
+    </article>
 
-            <h3>Quantum Information Theory</h3>
 
-            <p>
-                Building on my previous work in
-                <a href="https://doi.org/10.1103/PhysRevA.105.032450">
-                    quantum error correction
-                </a>,
-                I am interested in exploring connections
-                between algebraic methods, computational
-                complexity, and quantum information theory.
-            </p>
+    <article class="publication">
 
-        </article>
+        <div class="small-label">Master's Thesis</div>
 
-        <article class="card">
+        <h3>
+            Bounded Operators on a Hilbert Space
+            with Finite &#8484;-Grading
+        </h3>
 
-            <div class="small-label">
-                Interdisciplinary Collaboration
-            </div>
+        <p class="publication-journal">
+            College of Charleston, 2014.
+        </p>
 
-            <h3>Applied Machine Learning</h3>
+        <p>
+            Advisor: Dr. Oleg Smirnov
+        </p>
 
-            <p>
-                I enjoy designing and implementing machine
-                learning models for interdisciplinary
-                problems. My current collaboration with
-                Dr. John Davis explores applications of
-                neural networks to microscopy.
-            </p>
+        <div class="publication-links">
 
-        </article>
+            <a href="https://search.proquest.com/docview/1530298602">
+                Read Thesis
+            </a>
 
-        <article class="card">
+        </div>
 
-            <div class="small-label">
-                Mathematical Background
-            </div>
-
-            <h3>Algebraic Geometry</h3>
-
-            <p>
-                My doctoral work explored derived categories
-                and derived equivalences, including joint
-                research on
-                <a href="https://www.sciencedirect.com/science/article/abs/pii/S0021782421000143">
-                    kernels for Grassmann flops
-                </a>.
-                Algebraic geometry continues to influence
-                how I approach mathematical problems.
-            </p>
-
-        </article>
-
-    </div>
-
-    <a class="button button-outline" href="research.html">
-        Publications, Preprints &amp; Research
-    </a>
+    </article>
 
 </section>
 
 
-<!-- 5. TEACHING -->
+<!-- MATHEMATICAL BACKGROUND -->
 
-<section id="teaching">
+<section id="background">
 
-    <h2 class="section-title">Teaching and Learning</h2>
+    <h2 class="section-title">My Mathematical Background</h2>
 
     <p>
-        I want my students to understand why mathematics works,
-        rather than simply memorize how to do it. This is
-        something I try to emphasize regardless of whether
-        I am teaching an introductory mathematics course
-        or an advanced proof-based course.
+        I have been lucky throughout my mathematical education
+        to work with some wonderful mathematicians, many of
+        whom have influenced not only the mathematics I enjoy
+        but also the way I teach it.
     </p>
 
-    <p>
-        Since arriving at SMWC in 2020, I have taught more
-        than twenty different courses across mathematics,
-        statistics, computer science, physics, and analytics.
-    </p>
-
-    <div class="card-grid">
-
-        <article class="card">
-
-            <h3>Pure Mathematics</h3>
-
-            <p>
-                Introduction to Proofs, Abstract Algebra I
-                and II, Real Analysis, Linear Algebra,
-                Discrete Mathematics, and Graph Theory.
-            </p>
-
-        </article>
-
-        <article class="card">
-
-            <h3>Applied and Computational Mathematics</h3>
-
-            <p>
-                Mathematical Computing, Linear Optimization,
-                Machine Learning, Sports Analytics,
-                Quantum Algorithms, and Mathematical Modeling.
-            </p>
-
-        </article>
-
-        <article class="card">
-
-            <h3>Statistics and Data Analysis</h3>
-
-            <p>
-                Undergraduate and graduate statistics,
-                data analysis, and statistical computing
-                using Python and R.
-            </p>
-
-        </article>
-
-        <article class="card">
-
-            <h3>Foundational Mathematics and Science</h3>
-
-            <p>
-                Calculus I, II, and III, Mathematics
-                for Elementary Educators, College Algebra,
-                Precalculus, and College Physics I and II.
-            </p>
-
-        </article>
-
-    </div>
-
-    <h3>Mastery-Based Learning</h3>
+    <h3>Algebraic Geometry</h3>
 
     <p>
-        In my Calculus and College Physics courses, I have
-        developed a modified mastery-based learning system
-        that gives students multiple opportunities to
-        demonstrate their understanding of individual concepts.
-        To support this, I have developed original problem
-        banks and assessment materials.
-    </p>
-
-    <h3>Open Educational Resources</h3>
-
-    <p>
-        I use open educational resources or freely available
-        instructional materials in every course I teach.
-        In addition to my textbook, I have developed lecture
-        notes, problem banks, and computational examples
-        across a variety of mathematics courses.
-    </p>
-
-    <a href="bk_etc.html">
-        Explore my class notes and textbooks &rarr;
-    </a>
-
-    <div class="recognition">
-
-        Recipient of the 2022 Sister Mary Joseph Pomeroy
-        Award for Faculty Excellence and the 2026 AI for
-        Educators Award at Saint Mary-of-the-Woods College.
-
-    </div>
-
-</section>
-
-
-<!-- 6. CURRICULUM DEVELOPMENT -->
-
-<section id="curriculum">
-
-    <h2 class="section-title">Curriculum Development</h2>
-
-    <p>
-        Working at a small college has given me the opportunity
-        to develop not only individual courses but entire
-        academic programs. Much of this work has involved
-        finding ways to strengthen traditional mathematics
-        curricula while incorporating new computational
-        approaches.
-    </p>
-
-    <div class="card-grid">
-
-        <article class="card">
-
-            <h3>Mathematics</h3>
-
-            <p>
-                Redesigned the mathematics major to strengthen
-                its theoretical foundations while introducing
-                additional coursework in data science,
-                mathematical computing, and linear optimization.
-            </p>
-
-        </article>
-
-        <article class="card">
-
-            <h3>Computer Science</h3>
-
-            <p>
-                Designed the Computer Science major, developing
-                internally delivered courses and selecting
-                courses offered through an external
-                educational partnership.
-            </p>
-
-        </article>
-
-        <article class="card">
-
-            <h3>Engineering</h3>
-
-            <p>
-                Developed a 3+1 Engineering program in
-                collaboration with Marian University,
-                establishing curriculum pathways and
-                course equivalencies between institutions.
-            </p>
-
-        </article>
-
-        <article class="card">
-
-            <h3>Computational Science Laboratory</h3>
-
-            <p>
-                Established and maintain a ten-workstation
-                Linux laboratory using repurposed institutional
-                computers to support computational teaching
-                and undergraduate research.
-            </p>
-
-        </article>
-
-    </div>
-
-</section>
-
-
-<!-- 7. CONTACT -->
-
-<section id="contact">
-
-    <h2 class="section-title">Contact</h2>
-
-    <p>
-        Robert Vandermolen, Ph.D.<br>
-        Associate Professor of Mathematics<br>
-        Saint Mary-of-the-Woods College
-    </p>
-
-    <p>
-        Email:
-        <a href="mailto:robert.vandermolen@smwc.edu">
-            Robert.Vandermolen@smwc.edu
+        For my Ph.D., I studied algebraic geometry and derived
+        categories under the supervision of
+        <a href="https://www.matthewrobertballard.com/">
+            Dr. Matthew Ballard
         </a>
-        <br>
-        Office: Hulman Hall 306
+        at the University of South Carolina.
     </p>
+
+    <p>
+        Much of what originally drew me to algebraic geometry
+        was the beautiful interplay between algebra and
+        geometry, particularly in the study of Calabi–Yau
+        manifolds and mirror symmetry. Although my current
+        research has taken me in a different direction,
+        algebraic geometry continues to influence how I
+        think about mathematical problems.
+    </p>
+
+    <h3>Quantum Information Theory</h3>
+
+    <p>
+        Since I was an undergraduate, I have been fascinated
+        by quantum computing. I was fortunate to collaborate
+        with my friend Duncan Wright on a paper exploring
+        graph-theoretic approaches to quantum error correction.
+        This remains an area of mathematics I am excited
+        to explore further.
+    </p>
+
+    <h3>Algebra and Logic</h3>
+
+    <p>
+        My interest in algebra was greatly influenced by
+        my time working with
+        <a href="https://charleston.edu/math/faculty-staff/faculty/smirnov-oleg.php">
+            Dr. Oleg Smirnov
+        </a>
+        at the College of Charleston, where I had the
+        opportunity to study a variety of interesting
+        algebraic structures, including Lie triple systems.
+    </p>
+
+    <p>
+        My interest in mathematical logic was further
+        encouraged by the courses and seminars I attended
+        with Dr. George McNulty at the University of South
+        Carolina. It was George and
+        <a href="https://charleston.edu/math/faculty-staff/faculty/calini-annalisa.php">
+            Dr. Annalisa Calini
+        </a>
+        who most greatly influenced my approach to teaching
+        mathematical proofs and inspired me to write my
+        <a href="muddle.html">
+            Introduction to Proofs textbook
+        </a>.
+    </p>
+
+</section>
+
+
+<!-- SCHOLARLY RESOURCES -->
+
+<section>
+
+    <h2 class="section-title">Mathematics Education</h2>
+
+    <p>
+        Alongside my mathematical research, I also spend
+        considerable time developing educational materials,
+        particularly for students making the transition
+        from computational mathematics to proof-based
+        mathematics.
+    </p>
+
+    <p>
+        My open-access textbook,
+        <a href="muddle.html">
+            <em>A Beginning, a Muddle, and an End:
+            Proof Anyone Can Prove</em>
+        </a>,
+        is freely available online.
+    </p>
+
+    <a class="button button-outline"
+       href="book/web/frontmatter.html">
+        Read the Textbook
+    </a>
 
 </section>
 
@@ -971,27 +534,20 @@ footer a {
 
 <footer>
 
-    <p>
-        Robert Vandermolen | Mathematics
-    </p>
+    <p>Robert Vandermolen | Mathematics</p>
+
+    <a href="index.html">Home</a>
 
     <a href="https://github.com/robertvandermolen">
         GitHub
     </a>
 
-    <a href="research.html">
-        Research
-    </a>
+    <a href="muddle.html">Textbook</a>
 
-    <a href="muddle.html">
-        Textbook
-    </a>
-
-    <a href="new_CV.pdf">
-        CV
-    </a>
+    <a href="new_CV.pdf">CV</a>
 
 </footer>
 
 </body>
+
 </html>

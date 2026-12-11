@@ -1,149 +1,539 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>A Beginning, a Muddle, and an End</title>
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
-        }
-        .top-bar {
-            background-color: #0d2c6c;
-            color: white;
-            padding: 10px 20px;
-            text-align: center;
-            font-size: 1.5em;
-        }
-        .container {
-            display: flex;
-            margin: 20px;
-        }
-        .left-section {
-            flex: 1;
-            text-align: center;
-        }
-        .left-section img {
-            max-width: 80%;
-            height: auto;
-            margin-bottom: 20px;
-        }
-        .left-section button {
-            display: block;
-            margin: 10px auto;
-            padding: 10px 20px;
-            font-size: 1em;
-            background-color: #61aee1;
-            color: white;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-        }
-        .left-section button:hover {
-            background-color: #0d2c6c;
-        }
-        .right-section {
-            flex: 2;
-            padding: 20px;
-            background-color: white;
-            border-radius: 5px;
-            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
-        }
-        .about-author {
-            display: flex;
-            align-items: center;
-            margin-top: 20px;
-            background-color: #fff;
-            padding: 20px;
-            border-radius: 5px;
-            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
-        }
-        .about-author img {
-            max-width: 150px;
-            height: auto;
-            margin-right: 20px;
-            border-radius: 50%;
-        }
-        .about-author p {
-            flex: 1;
-            font-size: 1em;
-            line-height: 1.6;
-        }
-    </style>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>A Beginning, a Muddle, and an End | Robert Vandermolen</title>
+
+<meta name="description" content="A free, open-source introduction to mathematical proofs by Robert Vandermolen, with online and PDF editions and editable instructor resources.">
+
+<link rel="icon" type="image/png" href="img/Fav2.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
 </head>
+
 <body>
-    <div class="top-bar">A Beginning, a Muddle, and an End: Proof Anyone can Prove</div>
 
-    <div class="container">
-        <div class="left-section">
-            <a href="./book/web/index.html"><img src="Book-cover.png" alt="Book Cover"></a>
-            <button onclick="window.location.href='./book/web/index.html'">Read Online</button>
-            <button onclick="window.location.href='./book/a_beginning_a_muddle_and_an_end.pdf'">Download PDF</button>
+
+<!-- NAVIGATION -->
+
+<header>
+    <nav aria-label="Main navigation">
+
+        <a class="brand" href="index.html">
+            <span class="accent">Rob</span>ert Vandermolen
+        </a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="muddle.html" aria-current="page">Textbook</a>
+            <a href="student_research.html">Student Research</a>
+            <a href="research.html">Research</a>
+            <a href="teach.html">Teaching</a>
+            <a href="bk_etc.html">Resources</a>
+            <a href="new_CV.pdf">CV</a>
+            <a href="index.html#contact">Contact</a>
         </div>
-        <div class="right-section">
-            <p><em>A Beginning, a Muddle, and an End: Proof Anyone can Prove</em> is a free, open source textbook intended for second year math majors. It's purpose is to bridge the divide between the calculative courses like calculus and those with proofs like algebra and analysis. </p>
+
+    </nav>
+</header>
 
 
-
-			<p>Please contact the author with feedback and suggestions, or if you are decide to use the book in a course you are teaching.  You can also easily submit feedback about an error or typo by creating a <a href="https://github.com/robertvandermolen/MA203">GitHub issue</a>.</p>
-			
-			<h3>Get the book</h3>
-			
-			<p>The entire book is available for free as an <a href="./book/web/index.html">interactive online ebook</a>. This should work well on all screen sizes, including smart phones, and work will with screen readers for visually impaired students. </p>
-			
-			<p>For offline use, a <a href="./book/a_beginning_a_muddle_and_an_end.pdf">free pdf version</a>, suitable for reading on a tablet or computer, is available for download. This should be searchable and easy to navigate using embedded links. I do warn you that I have taken very little time formatting it so it looks good as a pdf and I highly recommend that you .</p>
-			
-			<h4>PreTeXt (and LaTeX) source</h4>
-
-			<p>The source files for this book are available on <a href="https://github.com/robertvandermolen/MA203" target="_blank">GitHub</a>.</p>
+<main class="container">
 
 
-			<h4>Instructor and student resources</h4>
+<!-- BOOK INTRODUCTION -->
 
-			<p>I have collected slides for each chapter, note the proofs are not included on the slides, as I prefer to write the proofs on the chalk board. The slides are provided as powerpoint files to make it the easiest for the broadest audience to be able to use and edit to their hearts desire.</p>
-			<ul>
-			<li><a href="slides/chapter1.pptx" target="_blank">Chapter 1 Slides</a>.</li>
-			<li><a href="slides/chapter2.pptx" target="_blank">Chapter 2 Slides</a>.</li>
-			<li><a href="slides/chapter3.pptx" target="_blank">Chapter 3 Slides</a>.</li>
-			<li><a href="slides/chapter4.pptx" target="_blank">Chapter 4 Slides</a>.</li>
-			<li><a href="slides/chapter5.pptx" target="_blank">Chapter 5 Slides</a>.</li>
-			<li><a href="slides/chapter6.pptx" target="_blank">Chapter 6 Slides</a>.</li>
-			<li><a href="slides/chapter7.pptx" target="_blank">Chapter 7 Slides</a>.</li>
-			</ul>
+<div class="page-heading">
 
-			</p>
+    <div class="small-label">
+        An Open-Access Mathematics Textbook
+    </div>
 
+    <div class="book-feature">
 
+        <div class="book-display">
 
-			<h3>About the book</h3>
+            <div>
 
-			<p>The text is an extended set of lecture notes from an introduction to proofs course at Saint Mary-of-the-Woods College. This course serves as an introduction to proofs course for math majors. Most students that would venture this far into the mathematics major have been enjoying these calculative classes, enjoying the comfort of an algorithm. Perhaps they were the student that loved Calculus III where they picutred three dimensional shapes and loved the visualiztation. Whatever it was I have seen far too many students then reach the more "rigorous" classes and then loose interest, changing majors or just stop enjoying mathematics. In my opinion this is just a shame! And this text tries to give students an algorithm to hold on to as they move deeper and deeper into the muddle. It is this transition from calculative to proving to why I choose instead of a combintorial based course, such a discrete mathematics, we take our trip in the the calculus student's favorite past time of numbers. So the student can rest assured that numbers are at the forefront of this course, even though we are exploring new and exciting paths where numbers may not take a leading role.</p>
+                <div class="book-title">
+                    A Beginning,<br>
+                    a Muddle,<br>
+                    and an End
+                </div>
 
-			<p>This text covers: propositional logic, arguments, basic proof methods, and naive set theory, relations and functions. The basic methods of proofs includ proofs by contradiction, contrapositive, proofs by induction, and of course direct proofs. In lieu of an introductory chapter with back ground this text insteads introduces everything that is needed when it is needed. Except the only assumed prerequisite and that is <em>College Algebra</em></p>
+                <div class="book-subtitle">
+                    Proof Anyone Can Prove
+                </div>
 
-			<p>It is not the purpose of this text to be a refrence it is meant to be read and worked through. The end of each chapter has suitable exercises. The exercises will be the first thing that the author works on for future editions and please send any suggestions!</p>
-
-
-			<p><h3>About the Author</h3></p>
-			
-			<div class="about-author">
-				
-                <img src="me_new.png" alt="Author Picture">
-                <p><a href="https://robertvandermolen.github.io/" target="_blank">Rob Vandermolen</a> is an assistant professor at Saint Mary-of-the-Woods College. He has taught mathematics at the college level for over 5 years and received multiple teaching awards. He received his Ph.D. in algebraic geometry from the University of South Carolina in 2020.</p>
             </div>
 
-            <p>Additional contributions came from: Faith Molnar, a hardworking undergraduate student graduating in 2025, who helped by typing up her notes taken in class!</p>
-
-			
-
-			<h3>License</h3>
-
-			<p><a href="http://creativecommons.org/licenses/by-sa/4.0/" rel="license" target="_blank"><img alt="Creative Commons License" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" style="border-width:0" /></a><br />
-			<span href="http://purl.org/dc/dcmitype/Text" property="dct:title" rel="dct:type" xmlns:dct="http://purl.org/dc/terms/">A Beginning, a Muddle, and an End: Proof Anyone can Prove</span> by <span property="cc:attributionName" xmlns:cc="http://creativecommons.org/ns#">Rob Vandermolen</span> is licensed under a <a href="http://creativecommons.org/licenses/by-sa/4.0/" rel="license" target="_blank">Creative Commons Attribution-ShareAlike 4.0 International License</a>. You are free to download, use, print, and even sell this work as you wish to. You can also modify the text as much as you like (create a custom edition for your students, for example), as long as you attribute the parts of the text you use to the author.</p>
+            <div class="book-author">
+                Robert Vandermolen
+            </div>
 
         </div>
+
+
+        <div class="book-description">
+
+            <h1>A Beginning, a Muddle, and an End</h1>
+
+            <h3>Proof Anyone Can Prove</h3>
+
+            <p>By Robert Vandermolen</p>
+
+            <p>
+                A free, open-source textbook intended for
+                mathematics students making the transition
+                from computational courses like Calculus
+                to proof-based courses like Abstract Algebra
+                and Real Analysis.
+            </p>
+
+            <div class="book-features">
+
+                <span>Free and Open Access</span>
+
+                <span>Original Illustrations</span>
+
+                <span>Interactive Online Edition</span>
+
+                <span>Editable Instructor Resources</span>
+
+            </div>
+
+            <div class="buttons">
+
+                <a class="button"
+                   href="book/web/frontmatter.html">
+                    Read Online
+                </a>
+
+                <a class="button button-outline"
+                   href="book/a_beginning_a_muddle_and_an_end.pdf">
+                    Download PDF
+                </a>
+
+            </div>
+
+        </div>
+
     </div>
+
+</div>
+
+
+<!-- ABOUT THE BOOK -->
+
+<section id="about">
+
+    <h2 class="section-title">About the Book</h2>
+
+    <p>
+        This textbook grew out of my lecture notes for an
+        Introduction to Proofs course at Saint Mary-of-the-Woods
+        College.
+    </p>
+
+    <p>
+        Most students who make it this far into a mathematics
+        major have enjoyed their computational mathematics
+        courses. Perhaps they enjoy the comfort of an algorithm,
+        or perhaps they were the student who loved Calculus III
+        because they could visualize the mathematics in three
+        dimensions.
+    </p>
+
+    <p>
+        Whatever it was that drew them to mathematics, I have
+        seen far too many students reach their first rigorous
+        proof-based course and lose that excitement. In my
+        opinion, that is just a shame!
+    </p>
+
+    <p>
+        This book is my attempt to help students hold on to
+        some of that familiarity as they move deeper and
+        deeper into the muddle.
+    </p>
+
+    <p>
+        Rather than taking a predominantly combinatorial
+        approach to introducing proofs, we begin with something
+        familiar to the calculus student: numbers. Although
+        numbers may eventually take a less prominent role,
+        they provide a comfortable starting point for exploring
+        new mathematical ideas.
+    </p>
+
+    <p>
+        This is not intended to be a reference book.
+        It is meant to be read, explored, and worked through.
+        The mathematical background needed throughout the
+        book is introduced when it is needed, rather than
+        all at once in an introductory chapter.
+    </p>
+
+    <div class="card-grid">
+
+        <article class="card">
+
+            <h3>Intended Audience</h3>
+
+            <p>
+                Undergraduate mathematics students taking
+                their first course in mathematical proofs.
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <h3>Prerequisites</h3>
+
+            <p>
+                College Algebra. No prior experience writing
+                mathematical proofs is assumed.
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <h3>Mathematical Topics</h3>
+
+            <p>
+                Propositional logic, mathematical arguments,
+                proof techniques, naive set theory,
+                relations, and functions.
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <h3>Proof Techniques</h3>
+
+            <p>
+                Direct proofs, proofs by contraposition,
+                proofs by contradiction, and mathematical
+                induction.
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- GET THE BOOK -->
+
+<section id="editions">
+
+    <h2 class="section-title">Get the Book</h2>
+
+    <p>
+        The entire textbook is freely available in both
+        an interactive online edition and a downloadable
+        PDF edition.
+    </p>
+
+    <div class="card-grid">
+
+        <article class="card">
+
+            <h3>Interactive Online Edition</h3>
+
+            <p>
+                The online edition is built using PreTeXt
+                and is designed to work across different
+                screen sizes and devices. This is the
+                edition I recommend to students.
+            </p>
+
+            <div class="buttons">
+
+                <a class="button"
+                   href="book/web/frontmatter.html">
+                    Read Online
+                </a>
+
+            </div>
+
+        </article>
+
+        <article class="card">
+
+            <h3>PDF Edition</h3>
+
+            <p>
+                A downloadable version of the entire book
+                for offline reading, printing, or use
+                on a tablet.
+            </p>
+
+            <div class="buttons">
+
+                <a class="button button-outline"
+                   href="book/a_beginning_a_muddle_and_an_end.pdf">
+                    Download PDF
+                </a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- INSTRUCTOR RESOURCES -->
+
+<section id="instructors">
+
+    <h2 class="section-title">Instructor Resources</h2>
+
+    <p>
+        I have made my lecture slides available for each
+        chapter of the textbook. These are provided as
+        editable PowerPoint files so instructors can adapt
+        them to their own courses.
+    </p>
+
+    <p>
+        You may notice that many of the proofs themselves
+        are not included in the slides. I much prefer
+        developing proofs on the board with my students
+        rather than presenting a finished proof on a slide.
+    </p>
+
+    <div class="chapter-grid">
+
+        <a class="chapter-link"
+           href="slides/chapter1.pptx">
+            Chapter 1
+            <span>PowerPoint Slides</span>
+        </a>
+
+        <a class="chapter-link"
+           href="slides/chapter2.pptx">
+            Chapter 2
+            <span>PowerPoint Slides</span>
+        </a>
+
+        <a class="chapter-link"
+           href="slides/chapter3.pptx">
+            Chapter 3
+            <span>PowerPoint Slides</span>
+        </a>
+
+        <a class="chapter-link"
+           href="slides/chapter4.pptx">
+            Chapter 4
+            <span>PowerPoint Slides</span>
+        </a>
+
+        <a class="chapter-link"
+           href="slides/chapter5.pptx">
+            Chapter 5
+            <span>PowerPoint Slides</span>
+        </a>
+
+        <a class="chapter-link"
+           href="slides/chapter6.pptx">
+            Chapter 6
+            <span>PowerPoint Slides</span>
+        </a>
+
+        <a class="chapter-link"
+           href="slides/chapter7.pptx">
+            Chapter 7
+            <span>PowerPoint Slides</span>
+        </a>
+
+    </div>
+
+
+    <h3>Source Files</h3>
+
+    <p>
+        The textbook is written in PreTeXt, and the
+        source files are available on GitHub.
+        Instructors are welcome to explore, adapt,
+        and build upon the materials.
+    </p>
+
+    <a class="button button-outline"
+       href="https://github.com/robertvandermolen/MA203">
+        View Source on GitHub
+    </a>
+
+</section>
+
+
+<!-- FEEDBACK -->
+
+<section id="feedback">
+
+    <h2 class="section-title">Feedback and Future Editions</h2>
+
+    <p>
+        This textbook continues to evolve through its use
+        in my Introduction to Proofs course. I am continually
+        revisiting explanations, illustrations, and exercises
+        based on my experiences working through the material
+        with students.
+    </p>
+
+    <p>
+        If you find a typo, have a suggestion, or think
+        something could be explained a little better,
+        I would love to hear from you!
+    </p>
+
+    <p>
+        If you are considering using the textbook in your
+        own course, please reach out. I would be excited
+        to hear how other instructors approach the
+        transition to proof-based mathematics.
+    </p>
+
+    <div class="buttons">
+
+        <a class="button"
+           href="mailto:robert.vandermolen@smwc.edu">
+            Contact Me
+        </a>
+
+        <a class="button button-outline"
+           href="https://github.com/robertvandermolen/MA203/issues">
+            Report a Typo or Suggestion
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT THE AUTHOR -->
+
+<section id="author">
+
+    <h2 class="section-title">About the Author</h2>
+
+    <div class="author-profile">
+
+        <img src="img/me_serious.png"
+             alt="Robert Vandermolen">
+
+        <div>
+
+            <h3>Robert Vandermolen</h3>
+
+            <p>
+                I am an Associate Professor of Mathematics
+                at Saint Mary-of-the-Woods College.
+                I received my Ph.D. in Mathematics from
+                the University of South Carolina in 2020,
+                where I studied algebraic geometry and
+                derived categories.
+            </p>
+
+            <p>
+                My teaching interests include the transition
+                to proof-based mathematics, mastery-based
+                learning, and the development of freely
+                accessible educational resources.
+            </p>
+
+            <p>
+                <a href="index.html">
+                    More about me &rarr;
+                </a>
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <h3>Acknowledgments</h3>
+
+    <p>
+        A special thank you to Faith Molnar, a mathematics
+        undergraduate at Saint Mary-of-the-Woods College
+        who graduated in 2025. Her work typing up her notes
+        from my Introduction to Proofs course helped get
+        this textbook started.
+    </p>
+
+</section>
+
+
+<!-- LICENSE -->
+
+<section id="license">
+
+    <h2 class="section-title">License</h2>
+
+    <p>
+        <em>A Beginning, a Muddle, and an End:
+        Proof Anyone Can Prove</em>
+        by Robert Vandermolen is licensed under a
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/">
+            Creative Commons Attribution-ShareAlike
+            4.0 International License
+        </a>.
+    </p>
+
+    <p>
+        You are free to download, share, print, adapt,
+        and even sell this work, provided that appropriate
+        attribution is given and adapted versions are
+        distributed under the same license.
+    </p>
+
+    <p>
+        Mathematics should be accessible. I hope these
+        materials help make it a little more so.
+    </p>
+
+</section>
+
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>Robert Vandermolen | Mathematics</p>
+
+    <a href="index.html">Home</a>
+
+    <a href="https://github.com/robertvandermolen/MA203">
+        Textbook Source
+    </a>
+
+    <a href="bk_etc.html">Other Resources</a>
+
+    <a href="new_CV.pdf">CV</a>
+
+</footer>
+
 </body>
+
 </html>
